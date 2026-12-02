@@ -1,0 +1,20 @@
+{
+  "deploy_scenario": "full",
+  "min_recall_val": 0.8,
+  "max_fp_real": 0.05,
+  "per_skenario": {
+    "full": {
+      "model": "XGBoost",
+      "layak": true,
+      "masalah": []
+    },
+    "origin": {
+      "model": "LightGBM",
+      "layak": false,
+      "masalah": [
+        "recall validation 69.1% < 80% (banyak phishing lolos)",
+        "FP pada URL aman realistis 11.0% > 5% (banyak URL sah diblokir)"
+      ]
+    }
+  }
+}
